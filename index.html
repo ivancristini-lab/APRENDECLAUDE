@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plan de 20 horas para dominar Claude.ai y Claude Code. 10 sesiones con contenido completo, recursos oficiales y review con IA.">
+  <meta property="og:title" content="Plan 20h · Claude.ai + Claude Code">
+  <meta property="og:description" content="De cero a eficiente en 10 sesiones de 2 horas. Principio de Pareto aplicado al aprendizaje de IA.">
+  <meta property="og:type" content="website">
+  <title>Plan 20h · Claude.ai + Claude Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+      <div class="logo">
+        <div class="logo-mark">C</div>
+        <div class="logo-text">
+          <div class="logo-name">Plan 20h · Claude</div>
+          <div class="logo-sub">Claude.ai + Claude Code</div>
+        </div>
+      </div>
+
+      <div class="progress-arc-wrap">
+        <svg class="arc-svg" width="56" height="56" viewBox="0 0 56 56">
+          <circle class="arc-track" cx="28" cy="28" r="22"
+                  stroke-dasharray="138.23" stroke-dashoffset="0"
+                  transform="rotate(-90 28 28)"/>
+          <circle class="arc-fill" id="arc-fill" cx="28" cy="28" r="22"
+                  stroke-dasharray="138.23" stroke-dashoffset="138.23"
+                  transform="rotate(-90 28 28)"/>
+        </svg>
+        <div class="progress-meta">
+          <div class="progress-count" id="prog-count">0 / 10</div>
+          <div class="progress-label">sesiones completadas</div>
+          <div class="progress-pct" id="prog-pct">0% del plan</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" id="sidebar-nav">
+      <!-- Built by JS -->
+    </nav>
+
+    <div class="sidebar-footer">
+      <label class="apikey-label" for="apikey-input">API Key — Reviews con IA</label>
+      <input type="password"
+             id="apikey-input"
+             class="apikey-input"
+             placeholder="sk-ant-api03-..."
+             autocomplete="off"
+             spellcheck="false">
+      <div class="apikey-note">
+        Necesaria para generar repasos con IA.<br>
+        Gratis en <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-eyebrow">Guía de aprendizaje · Principio de Pareto</div>
+      <h1 class="hero-title">
+        De cero a eficiente con<br>
+        <em>Claude.ai + Claude Code</em>
+      </h1>
+      <p class="hero-desc">
+        Un plan de 20 horas enfocado en el 20% del conocimiento que genera el 80% de los resultados.
+        Cada sesión tiene temas expandibles por capas, recursos con hipervínculos reales,
+        práctica paso a paso y un repaso final generado por IA.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num"><span id="stat-sessions">10</span></div>
+          <div class="stat-label">sesiones · 2h c/u</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span id="stat-topics">—</span></div>
+          <div class="stat-label">temas profundos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span id="stat-steps">—</span></div>
+          <div class="stat-label">pasos de práctica</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span id="stat-links">—</span></div>
+          <div class="stat-label">recursos linkados</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK LINKS -->
+    <section class="quicklinks-section">
+      <div class="section-eyebrow">Referencias rápidas — los documentos más importantes</div>
+      <div class="quicklinks-grid" id="quicklinks-grid">
+        <!-- Built by JS -->
+      </div>
+    </section>
+
+    <!-- SESSIONS -->
+    <section class="sessions-wrap">
+      <div id="sessions-container">
+        <!-- Built by JS -->
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="community-section">
+      <div class="section-eyebrow">Comunidad y recursos para mantenerse al día</div>
+      <div class="community-grid">
+        <a class="comm-card" href="https://www.reddit.com/r/ClaudeAI" target="_blank" rel="noopener">
+          <div class="comm-icon">🗣️</div>
+          <div class="comm-name">r/ClaudeAI</div>
+          <div class="comm-desc">Comunidad principal. Workflows, tips, comparativas y preguntas. Muy activo — nuevas técnicas antes que cualquier tutorial.</div>
+        </a>
+        <a class="comm-card" href="https://www.reddit.com/r/ClaudeCode" target="_blank" rel="noopener">
+          <div class="comm-icon">⌨️</div>
+          <div class="comm-name">r/ClaudeCode</div>
+          <div class="comm-desc">Específico de Claude Code. Scripts, MCP configs, problemas comunes y soluciones de la comunidad.</div>
+        </a>
+        <a class="comm-card" href="https://www.anthropic.com/news" target="_blank" rel="noopener">
+          <div class="comm-icon">📡</div>
+          <div class="comm-name">Anthropic News</div>
+          <div class="comm-desc">Anuncios oficiales de modelos, features y actualizaciones. La fuente primaria para cambios importantes.</div>
+        </a>
+        <a class="comm-card" href="https://docs.anthropic.com" target="_blank" rel="noopener">
+          <div class="comm-icon">📚</div>
+          <div class="comm-name">docs.anthropic.com</div>
+          <div class="comm-desc">La referencia central. Consultala cuando algo cambió o necesitás precisión técnica sobre un comportamiento específico.</div>
+        </a>
+        <a class="comm-card" href="https://academy.anthropic.com" target="_blank" rel="noopener">
+          <div class="comm-icon">🎓</div>
+          <div class="comm-name">Anthropic Academy</div>
+          <div class="comm-desc">Cursos gratuitos oficiales. AI Fluency for Nonprofits está especialmente recomendado para fundaciones.</div>
+        </a>
+        <a class="comm-card" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">
+          <div class="comm-icon">🌟</div>
+          <div class="comm-name">GitHub — Best Practices</div>
+          <div class="comm-desc">Repositorio colaborativo actualizado con cada release importante. Mejores prácticas consolidadas de la comunidad.</div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Scripts — order matters -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
